@@ -1,0 +1,7 @@
+Material,Geometry,Active_Mass_kg,Peak_Temp_C,Temp_at_20s_C,Thermal_Stress_MPa,Est_VonMises_MPa,Factor_of_Safety
+Gray Cast Iron (FG260),Solid,7.32,141.1,81.5,80.3,80.5,3.23
+Gray Cast Iron (FG260),Ventilated,4.57,164.4,106.6,97.1,97.5,2.67
+Stainless Steel (AISI 420),Solid,7.87,163.8,77.9,172.3,172.4,2.0
+Stainless Steel (AISI 420),Ventilated,4.92,184.1,101.6,198.4,198.6,1.74
+Aluminum MMC (Al-SiC),Solid,2.87,135.0,103.0,113.9,114.0,2.54
+Aluminum MMC (Al-SiC),Ventilated,1.79,172.9,135.2,155.0,155.3,1.87
